@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+h5py
+gymnasium[mujoco]>=0.29
+mujoco>=2.3.3
+pandas
+matplotlib

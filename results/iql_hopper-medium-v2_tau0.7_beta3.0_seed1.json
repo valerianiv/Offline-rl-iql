@@ -1,0 +1,11 @@
+{
+  "env": "hopper-medium-v2",
+  "seed": 1,
+  "expectile": 0.7,
+  "beta": 3.0,
+  "steps": 1000000,
+  "final_score": 51.355617284023594,
+  "last10_mean": 53.58717854695319,
+  "best_score": 62.72522948067543,
+  "minutes": 130.31920771598817
+}
